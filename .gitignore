@@ -1,0 +1,31 @@
+# Build outputs
+target/
+build/
+*.class
+*.jar.unpacked/
+
+# Prebuilt artifacts (already included in dist/)
+dist/*.jar
+dist/lib/*.jar
+
+# Results data (can be regenerated; large for git)
+results/*.csv
+results/console_output.txt
+
+# Preview images
+target/preview/
+
+# OS temporary files
+*.swp
+*.swo
+*~
+
+# IDE specific
+/.vscode/
+/.target/
+/.mvn/
+
+# Local configuration
+.local.properties
+.settings/
+```

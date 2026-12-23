@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+
+  <groupId>edu.gudgk</groupId>
+  <artifactId>cloudsim-scheduling-simulation</artifactId>
+  <version>1.0.0</version>
+  <packaging>jar</packaging>
+
+  <name>Cloud Task Scheduling Simulation using CloudSim</name>
+  <description>
+    Simulation study of FCFS, Round Robin, SJF and LJF task-scheduling policies on a
+    heterogeneous cloud data center, built on CloudSim 3.0.3.
+  </description>
+
+  <properties>
+    <maven.compiler.release>11</maven.compiler.release>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
+    <junit.version>5.10.2</junit.version>
+  </properties>
+
+  <dependencies>
+    <!--
+      CloudSim 3.0.3 and its runtime dependency are vendored in lib/ so the
+      project builds without downloading CloudSim. They are declared as
+      system-scope dependencies so Maven puts them on the compile/test classpath.
+    -->
+    <dependency>
+      <groupId>org.cloudbus.cloudsim</groupId>
+      <artifactId>cloudsim</artifactId>
+      <version>3.0.3</version>
+      <scope>system</scope>
+      <systemPath>${project.basedir}/lib/cloudsim-3.0.3.jar</systemPath>
+    </dependency>
+    <dependency>
+      <groupId>org.apache.commons</groupId>
+      <artifactId>commons-math3</artifactId>
+      <version>3.6.1</version>
+      <scope>system</scope>
+      <systemPath>${project.basedir}/lib/commons-math3-3.6.1.jar</systemPath>
+    </dependency>
+
+    <dependency>
+      <groupId>org.junit.jupiter</groupId>
+      <artifactId>junit-jupiter</artifactId>
+      <version>${junit.version}</version>
+      <scope>test</scope>
+    </dependency>
+  </dependencies>
+
+  <build>
+    <finalName>cloudsim-scheduling-simulation-${project.version}</finalName>
+    <plugins>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-compiler-plugin</artifactId>
+        <version>3.13.0</version>
+        <configuration>
+          <release>11</release>
+          <encoding>UTF-8</encoding>
+        </configuration>
+      </plugin>
+
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-surefire-plugin</artifactId>
+        <version>3.2.5</version>
+      </plugin>
+
+      <!--
+        Produces target/cloudsim-scheduling-simulation-1.0.0.jar with a
+        Class-Path manifest entry pointing at ../lib/*.jar (relative to target/),
+        so "java -jar target/cloudsim-scheduling-simulation-1.0.0.jar" works
+        from the project root without copying dependencies.
+      -->
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-jar-plugin</artifactId>
+        <version>3.4.2</version>
+        <configuration>
+          <archive>
+            <manifest>
+              <mainClass>edu.gudgk.cloudsim.scheduling.Main</mainClass>
+            </manifest>
+            <!-- Resolved relative to target/cloudsim-scheduling-simulation-1.0.0.jar -->
+            <manifestEntries>
+              <Class-Path>../lib/cloudsim-3.0.3.jar ../lib/commons-math3-3.6.1.jar</Class-Path>
+            </manifestEntries>
+          </archive>
+        </configuration>
+      </plugin>
+
+      <plugin>
+        <groupId>org.codehaus.mojo</groupId>
+        <artifactId>exec-maven-plugin</artifactId>
+        <version>3.2.0</version>
+        <configuration>
+          <mainClass>edu.gudgk.cloudsim.scheduling.Main</mainClass>
+        </configuration>
+      </plugin>
+    </plugins>
+  </build>
+</project>

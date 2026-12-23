@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 420" width="660" height="420" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" role="img">
+<text x="62.00" y="26.00" font-size="14.0" fill="#0F2A4A" font-weight="700" text-anchor="start">Trade-off between makespan and average turnaround</text>
+<line x1="85.83" y1="52.00" x2="85.83" y2="354.00" stroke="#E2E8F0" stroke-width="1.0"/>
+<text x="85.83" y="372.00" font-size="11.2" fill="#64748B" font-weight="400" text-anchor="middle">10</text>
+<line x1="204.96" y1="52.00" x2="204.96" y2="354.00" stroke="#E2E8F0" stroke-width="1.0"/>
+<text x="204.96" y="372.00" font-size="11.2" fill="#64748B" font-weight="400" text-anchor="middle">20</text>
+<line x1="324.09" y1="52.00" x2="324.09" y2="354.00" stroke="#E2E8F0" stroke-width="1.0"/>
+<text x="324.09" y="372.00" font-size="11.2" fill="#64748B" font-weight="400" text-anchor="middle">30</text>
+<line x1="443.22" y1="52.00" x2="443.22" y2="354.00" stroke="#E2E8F0" stroke-width="1.0"/>
+<text x="443.22" y="372.00" font-size="11.2" fill="#64748B" font-weight="400" text-anchor="middle">40</text>
+<line x1="562.35" y1="52.00" x2="562.35" y2="354.00" stroke="#E2E8F0" stroke-width="1.0"/>
+<text x="562.35" y="372.00" font-size="11.2" fill="#64748B" font-weight="400" text-anchor="middle">50</text>
+<line x1="62.00" y1="326.55" x2="610.00" y2="326.55" stroke="#E2E8F0" stroke-width="1.0"/>
+<text x="54.00" y="330.35" font-size="11.2" fill="#64748B" font-weight="400" text-anchor="end">40</text>
+<line x1="62.00" y1="287.32" x2="610.00" y2="287.32" stroke="#E2E8F0" stroke-width="1.0"/>
+<text x="54.00" y="291.12" font-size="11.2" fill="#64748B" font-weight="400" text-anchor="end">50</text>
+<line x1="62.00" y1="248.10" x2="610.00" y2="248.10" stroke="#E2E8F0" stroke-width="1.0"/>
+<text x="54.00" y="251.90" font-size="11.2" fill="#64748B" font-weight="400" text-anchor="end">60</text>
+<line x1="62.00" y1="208.88" x2="610.00" y2="208.88" stroke="#E2E8F0" stroke-width="1.0"/>
+<text x="54.00" y="212.68" font-size="11.2" fill="#64748B" font-weight="400" text-anchor="end">70</text>
+<line x1="62.00" y1="169.66" x2="610.00" y2="169.66" stroke="#E2E8F0" stroke-width="1.0"/>
+<text x="54.00" y="173.46" font-size="11.2" fill="#64748B" font-weight="400" text-anchor="end">80</text>
+<line x1="62.00" y1="130.44" x2="610.00" y2="130.44" stroke="#E2E8F0" stroke-width="1.0"/>
+<text x="54.00" y="134.24" font-size="11.2" fill="#64748B" font-weight="400" text-anchor="end">90</text>
+<line x1="62.00" y1="91.22" x2="610.00" y2="91.22" stroke="#E2E8F0" stroke-width="1.0"/>
+<text x="54.00" y="95.02" font-size="11.2" fill="#64748B" font-weight="400" text-anchor="end">100</text>
+<line x1="62.00" y1="52.00" x2="610.00" y2="52.00" stroke="#E2E8F0" stroke-width="1.0"/>
+<text x="54.00" y="55.80" font-size="11.2" fill="#64748B" font-weight="400" text-anchor="end">110</text>
+<line x1="62.00" y1="354.00" x2="610.00" y2="354.00" stroke="#CBD5E1" stroke-width="1.3"/>
+<line x1="62.00" y1="52.00" x2="62.00" y2="354.00" stroke="#CBD5E1" stroke-width="1.3"/>
+<text x="336.00" y="393.00" font-size="12.0" fill="#64748B" font-weight="400" text-anchor="middle">Average turnaround (s) — lower is better (←)</text>
+<text x="20.00" y="203.00" font-size="12.0" fill="#64748B" font-weight="400" text-anchor="middle" transform="rotate(-90 20.00 203.00)">Makespan (s) — lower is better (↓)</text>
+<line x1="231.46" y1="307.72" x2="270.93" y2="249.31" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M 274.29 244.34 L 268.55 247.70 L 273.32 250.92 Z" fill="#94A3B8"/>
+<line x1="266.57" y1="201.51" x2="340.63" y2="105.98" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M 344.30 101.24 L 338.35 104.21 L 342.90 107.74 Z" fill="#94A3B8"/>
+<line x1="171.40" y1="308.92" x2="148.51" y2="253.62" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M 146.22 248.08 L 145.85 254.72 L 151.17 252.52 Z" fill="#94A3B8"/>
+<line x1="293.57" y1="322.09" x2="483.05" y2="273.77" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M 488.87 272.28 L 482.34 270.98 L 483.77 276.56 Z" fill="#94A3B8"/>
+<circle cx="226.98" cy="314.35" r="5.40" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.0"/>
+<circle cx="261.66" cy="207.83" r="5.40" fill="#FFFFFF" stroke="#DC2626" stroke-width="2.0"/>
+<circle cx="174.46" cy="316.31" r="5.40" fill="#FFFFFF" stroke="#059669" stroke-width="2.0"/>
+<circle cx="285.82" cy="324.06" r="5.40" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2.0"/>
+<rect x="273.73" y="231.28" width="11.20" height="11.20" fill="#2563EB" rx="1.2" stroke="#FFFFFF" stroke-width="0.8"/>
+<rect x="344.22" y="88.52" width="11.20" height="11.20" fill="#DC2626" rx="1.2" stroke="#FFFFFF" stroke-width="0.8"/>
+<rect x="137.17" y="234.16" width="11.20" height="11.20" fill="#059669" rx="1.2" stroke="#FFFFFF" stroke-width="0.8"/>
+<rect x="491.99" y="264.46" width="11.20" height="11.20" fill="#7C3AED" rx="1.2" stroke="#FFFFFF" stroke-width="0.8"/>
+<text x="166.46" y="334.31" font-size="10.3" fill="#059669" font-weight="700" text-anchor="end">SJF</text>
+<text x="228.98" y="303.35" font-size="10.3" fill="#2563EB" font-weight="700" text-anchor="start">FCFS</text>
+<text x="293.82" y="342.06" font-size="10.3" fill="#7C3AED" font-weight="700" text-anchor="start">LJF (LPT)</text>
+<text x="271.66" y="210.83" font-size="10.3" fill="#DC2626" font-weight="700" text-anchor="start">Round Robin</text>
+<text x="132.77" y="231.76" font-size="11.6" fill="#059669" font-weight="700" text-anchor="end">SJF</text>
+<text x="288.33" y="253.88" font-size="11.6" fill="#2563EB" font-weight="700" text-anchor="start">FCFS</text>
+<text x="497.59" y="258.06" font-size="11.6" fill="#7C3AED" font-weight="700" text-anchor="middle">LJF (LPT)</text>
+<text x="360.82" y="91.12" font-size="11.6" fill="#DC2626" font-weight="700" text-anchor="start">Round Robin</text>
+<rect x="74.00" y="62.00" width="204.00" height="45.00" fill="#FFFFFF" rx="6" stroke="#CBD5E1" stroke-width="1.0" opacity="0.96"/>
+<circle cx="90.00" cy="76.50" r="4.60" fill="#FFFFFF" stroke="#475569" stroke-width="1.6"/>
+<text x="102.00" y="80.50" font-size="10.8" fill="#1F2937" font-weight="400" text-anchor="start">Balanced workload (E1)</text>
+<rect x="180.40" y="90.90" width="9.20" height="9.20" fill="#475569" rx="1.0"/>
+<text x="197.00" y="99.50" font-size="10.8" fill="#1F2937" font-weight="400" text-anchor="start">Skewed workload (E2)</text>
+</svg>

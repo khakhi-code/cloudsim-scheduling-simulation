@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 286" width="720" height="286" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" role="img">
+<text x="56.00" y="24.00" font-size="13.4" fill="#0F2A4A" font-weight="700" text-anchor="start">(a) Balanced workload (seed 1)</text>
+<text x="56.00" y="41.00" font-size="10.8" fill="#64748B" font-weight="400" text-anchor="start">40 tasks · uniform 2,000–12,000 MI</text>
+<line x1="56.00" y1="232.00" x2="342.00" y2="232.00" stroke="#E2E8F0" stroke-width="1.0"/>
+<text x="48.00" y="235.80" font-size="11.2" fill="#64748B" font-weight="400" text-anchor="end">0</text>
+<line x1="56.00" y1="176.67" x2="342.00" y2="176.67" stroke="#E2E8F0" stroke-width="1.0"/>
+<text x="48.00" y="180.47" font-size="11.2" fill="#64748B" font-weight="400" text-anchor="end">5</text>
+<line x1="56.00" y1="121.33" x2="342.00" y2="121.33" stroke="#E2E8F0" stroke-width="1.0"/>
+<text x="48.00" y="125.13" font-size="11.2" fill="#64748B" font-weight="400" text-anchor="end">10</text>
+<line x1="56.00" y1="66.00" x2="342.00" y2="66.00" stroke="#E2E8F0" stroke-width="1.0"/>
+<text x="48.00" y="69.80" font-size="11.2" fill="#64748B" font-weight="400" text-anchor="end">15</text>
+<line x1="56.00" y1="232.00" x2="342.00" y2="232.00" stroke="#CBD5E1" stroke-width="1.3"/>
+<line x1="56.00" y1="66.00" x2="56.00" y2="232.00" stroke="#CBD5E1" stroke-width="1.3"/>
+<text x="18.00" y="149.00" font-size="12.0" fill="#64748B" font-weight="400" text-anchor="middle" transform="rotate(-90 18.00 149.00)">Tasks per 1,000 MI bin</text>
+<rect x="70.22" y="209.87" width="5.61" height="22.13" fill="#3B82F6" rx="1.2"/>
+<rect x="77.03" y="220.93" width="5.61" height="11.07" fill="#3B82F6" rx="1.2"/>
+<rect x="83.84" y="165.60" width="5.61" height="66.40" fill="#3B82F6" rx="1.2"/>
+<rect x="90.65" y="176.67" width="5.61" height="55.33" fill="#3B82F6" rx="1.2"/>
+<rect x="97.46" y="176.67" width="5.61" height="55.33" fill="#3B82F6" rx="1.2"/>
+<rect x="104.27" y="165.60" width="5.61" height="66.40" fill="#3B82F6" rx="1.2"/>
+<rect x="111.08" y="209.87" width="5.61" height="22.13" fill="#3B82F6" rx="1.2"/>
+<rect x="117.89" y="132.40" width="5.61" height="99.60" fill="#3B82F6" rx="1.2"/>
+<rect x="124.70" y="220.93" width="5.61" height="11.07" fill="#3B82F6" rx="1.2"/>
+<rect x="131.50" y="198.80" width="5.61" height="33.20" fill="#3B82F6" rx="1.2"/>
+<line x1="56.00" y1="232.00" x2="56.00" y2="236.00" stroke="#CBD5E1" stroke-width="1.1"/>
+<text x="56.00" y="250.00" font-size="11.2" fill="#334155" font-weight="400" text-anchor="middle">0</text>
+<line x1="124.10" y1="232.00" x2="124.10" y2="236.00" stroke="#CBD5E1" stroke-width="1.1"/>
+<text x="124.10" y="250.00" font-size="11.2" fill="#334155" font-weight="400" text-anchor="middle">10k</text>
+<line x1="192.19" y1="232.00" x2="192.19" y2="236.00" stroke="#CBD5E1" stroke-width="1.1"/>
+<text x="192.19" y="250.00" font-size="11.2" fill="#334155" font-weight="400" text-anchor="middle">20k</text>
+<line x1="260.29" y1="232.00" x2="260.29" y2="236.00" stroke="#CBD5E1" stroke-width="1.1"/>
+<text x="260.29" y="250.00" font-size="11.2" fill="#334155" font-weight="400" text-anchor="middle">30k</text>
+<line x1="328.38" y1="232.00" x2="328.38" y2="236.00" stroke="#CBD5E1" stroke-width="1.1"/>
+<text x="328.38" y="250.00" font-size="11.2" fill="#334155" font-weight="400" text-anchor="middle">40k</text>
+<text x="199.00" y="268.00" font-size="11.8" fill="#64748B" font-weight="400" text-anchor="middle">Task length (MI)</text>
+<text x="400.00" y="24.00" font-size="13.4" fill="#0F2A4A" font-weight="700" text-anchor="start">(b) Skewed workload (seed 1)</text>
+<text x="400.00" y="41.00" font-size="10.8" fill="#64748B" font-weight="400" text-anchor="start">35 short + 5 heavy tasks</text>
+<line x1="400.00" y1="232.00" x2="686.00" y2="232.00" stroke="#E2E8F0" stroke-width="1.0"/>
+<text x="392.00" y="235.80" font-size="11.2" fill="#64748B" font-weight="400" text-anchor="end">0</text>
+<line x1="400.00" y1="176.67" x2="686.00" y2="176.67" stroke="#E2E8F0" stroke-width="1.0"/>
+<text x="392.00" y="180.47" font-size="11.2" fill="#64748B" font-weight="400" text-anchor="end">5</text>
+<line x1="400.00" y1="121.33" x2="686.00" y2="121.33" stroke="#E2E8F0" stroke-width="1.0"/>
+<text x="392.00" y="125.13" font-size="11.2" fill="#64748B" font-weight="400" text-anchor="end">10</text>
+<line x1="400.00" y1="66.00" x2="686.00" y2="66.00" stroke="#E2E8F0" stroke-width="1.0"/>
+<text x="392.00" y="69.80" font-size="11.2" fill="#64748B" font-weight="400" text-anchor="end">15</text>
+<line x1="400.00" y1="232.00" x2="686.00" y2="232.00" stroke="#CBD5E1" stroke-width="1.3"/>
+<line x1="400.00" y1="66.00" x2="400.00" y2="232.00" stroke="#CBD5E1" stroke-width="1.3"/>
+<text x="362.00" y="149.00" font-size="12.0" fill="#64748B" font-weight="400" text-anchor="middle" transform="rotate(-90 362.00 149.00)">Tasks per 1,000 MI bin</text>
+<rect x="407.41" y="110.27" width="5.61" height="121.73" fill="#F97316" rx="1.2"/>
+<rect x="414.22" y="110.27" width="5.61" height="121.73" fill="#F97316" rx="1.2"/>
+<rect x="421.03" y="165.60" width="5.61" height="66.40" fill="#F97316" rx="1.2"/>
+<rect x="427.84" y="154.53" width="5.61" height="77.47" fill="#F97316" rx="1.2"/>
+<rect x="536.79" y="220.93" width="5.61" height="11.07" fill="#F97316" rx="1.2"/>
+<rect x="543.60" y="220.93" width="5.61" height="11.07" fill="#F97316" rx="1.2"/>
+<rect x="550.41" y="220.93" width="5.61" height="11.07" fill="#F97316" rx="1.2"/>
+<rect x="591.27" y="220.93" width="5.61" height="11.07" fill="#F97316" rx="1.2"/>
+<rect x="604.89" y="220.93" width="5.61" height="11.07" fill="#F97316" rx="1.2"/>
+<line x1="400.00" y1="232.00" x2="400.00" y2="236.00" stroke="#CBD5E1" stroke-width="1.1"/>
+<text x="400.00" y="250.00" font-size="11.2" fill="#334155" font-weight="400" text-anchor="middle">0</text>
+<line x1="468.10" y1="232.00" x2="468.10" y2="236.00" stroke="#CBD5E1" stroke-width="1.1"/>
+<text x="468.10" y="250.00" font-size="11.2" fill="#334155" font-weight="400" text-anchor="middle">10k</text>
+<line x1="536.19" y1="232.00" x2="536.19" y2="236.00" stroke="#CBD5E1" stroke-width="1.1"/>
+<text x="536.19" y="250.00" font-size="11.2" fill="#334155" font-weight="400" text-anchor="middle">20k</text>
+<line x1="604.29" y1="232.00" x2="604.29" y2="236.00" stroke="#CBD5E1" stroke-width="1.1"/>
+<text x="604.29" y="250.00" font-size="11.2" fill="#334155" font-weight="400" text-anchor="middle">30k</text>
+<line x1="672.38" y1="232.00" x2="672.38" y2="236.00" stroke="#CBD5E1" stroke-width="1.1"/>
+<text x="672.38" y="250.00" font-size="11.2" fill="#334155" font-weight="400" text-anchor="middle">40k</text>
+<text x="543.00" y="268.00" font-size="11.8" fill="#64748B" font-weight="400" text-anchor="middle">Task length (MI)</text>
+</svg>

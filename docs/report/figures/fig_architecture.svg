@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 356" width="740" height="356" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" role="img">
+<rect x="10.00" y="24.00" width="164.00" height="112.00" fill="#EFF6FF" rx="10" stroke="#2563EB" stroke-width="1.4"/>
+<circle cx="27.00" cy="24.00" r="9.40" fill="#2563EB" stroke="#FFFFFF" stroke-width="2.4"/>
+<text x="27.00" y="28.00" font-size="11.0" fill="#FFFFFF" font-weight="700" text-anchor="middle">1</text>
+<text x="92.00" y="53.00" font-size="12.2" fill="#2563EB" font-weight="700" text-anchor="middle">Inputs</text>
+<text x="92.00" y="77.00" font-size="10.4" fill="#1F2937" font-weight="400" text-anchor="middle">WorkloadGenerator (seeded)</text>
+<text x="92.00" y="95.50" font-size="10.4" fill="#1F2937" font-weight="400" text-anchor="middle">4 heterogeneous VMs</text>
+<text x="92.00" y="114.00" font-size="10.4" fill="#1F2937" font-weight="400" text-anchor="middle">1,000–2,500 MIPS</text>
+<rect x="196.00" y="24.00" width="164.00" height="112.00" fill="#ECFDF5" rx="10" stroke="#059669" stroke-width="1.4"/>
+<circle cx="213.00" cy="24.00" r="9.40" fill="#059669" stroke="#FFFFFF" stroke-width="2.4"/>
+<text x="213.00" y="28.00" font-size="11.0" fill="#FFFFFF" font-weight="700" text-anchor="middle">2</text>
+<text x="278.00" y="53.00" font-size="12.2" fill="#059669" font-weight="700" text-anchor="middle">SchedulePlanner (pure)</text>
+<text x="278.00" y="77.00" font-size="10.4" fill="#1F2937" font-weight="400" text-anchor="middle">FCFS · RR · SJF · LJF</text>
+<text x="278.00" y="95.50" font-size="10.4" fill="#1F2937" font-weight="400" text-anchor="middle">placement + dispatch order</text>
+<text x="278.00" y="114.00" font-size="10.4" fill="#1F2937" font-weight="400" text-anchor="middle">no CloudSim dependency</text>
+<rect x="382.00" y="24.00" width="164.00" height="112.00" fill="#FFFBEB" rx="10" stroke="#D97706" stroke-width="1.4"/>
+<circle cx="399.00" cy="24.00" r="9.40" fill="#D97706" stroke="#FFFFFF" stroke-width="2.4"/>
+<text x="399.00" y="28.00" font-size="11.0" fill="#FFFFFF" font-weight="700" text-anchor="middle">3</text>
+<text x="464.00" y="53.00" font-size="12.2" fill="#D97706" font-weight="700" text-anchor="middle">SchedulePlan</text>
+<text x="464.00" y="77.00" font-size="10.4" fill="#1F2937" font-weight="400" text-anchor="middle">assignments, queue position</text>
+<text x="464.00" y="95.50" font-size="10.4" fill="#1F2937" font-weight="400" text-anchor="middle">planned start / finish</text>
+<text x="464.00" y="114.00" font-size="10.4" fill="#1F2937" font-weight="400" text-anchor="middle">invariants I1–I9 checked</text>
+<rect x="568.00" y="24.00" width="164.00" height="112.00" fill="#F5F3FF" rx="10" stroke="#7C3AED" stroke-width="1.4"/>
+<circle cx="585.00" cy="24.00" r="9.40" fill="#7C3AED" stroke="#FFFFFF" stroke-width="2.4"/>
+<text x="585.00" y="28.00" font-size="11.0" fill="#FFFFFF" font-weight="700" text-anchor="middle">4</text>
+<text x="650.00" y="53.00" font-size="12.2" fill="#7C3AED" font-weight="700" text-anchor="middle">CloudSim 3.0.3 run</text>
+<text x="650.00" y="77.00" font-size="10.4" fill="#1F2937" font-weight="400" text-anchor="middle">SchedulingBroker enforces</text>
+<text x="650.00" y="95.50" font-size="10.4" fill="#1F2937" font-weight="400" text-anchor="middle">VM id + dispatch order</text>
+<text x="650.00" y="114.00" font-size="10.4" fill="#1F2937" font-weight="400" text-anchor="middle">SpaceShared FIFO queues</text>
+<rect x="10.00" y="216.00" width="164.00" height="112.00" fill="#F5F3FF" rx="10" stroke="#7C3AED" stroke-width="1.4"/>
+<circle cx="27.00" cy="216.00" r="9.40" fill="#7C3AED" stroke="#FFFFFF" stroke-width="2.4"/>
+<text x="27.00" y="220.00" font-size="11.0" fill="#FFFFFF" font-weight="700" text-anchor="middle">5</text>
+<text x="92.00" y="245.00" font-size="12.2" fill="#7C3AED" font-weight="700" text-anchor="middle">Observed run + checks</text>
+<text x="92.00" y="269.00" font-size="10.4" fill="#1F2937" font-weight="400" text-anchor="middle">Cloudlet times, VM, status</text>
+<text x="92.00" y="287.50" font-size="10.4" fill="#1F2937" font-weight="400" text-anchor="middle">exact VM &amp; FIFO order</text>
+<text x="92.00" y="306.00" font-size="10.4" fill="#1F2937" font-weight="400" text-anchor="middle">|observed − planned| ≤ 1.0 s</text>
+<rect x="196.00" y="216.00" width="164.00" height="112.00" fill="#ECFDF5" rx="10" stroke="#059669" stroke-width="1.4"/>
+<circle cx="213.00" cy="216.00" r="9.40" fill="#059669" stroke="#FFFFFF" stroke-width="2.4"/>
+<text x="213.00" y="220.00" font-size="11.0" fill="#FFFFFF" font-weight="700" text-anchor="middle">6</text>
+<text x="278.00" y="245.00" font-size="12.2" fill="#059669" font-weight="700" text-anchor="middle">Metrics (observed)</text>
+<text x="278.00" y="269.00" font-size="10.4" fill="#1F2937" font-weight="400" text-anchor="middle">makespan, turnaround, waiting</text>
+<text x="278.00" y="287.50" font-size="10.4" fill="#1F2937" font-weight="400" text-anchor="middle">throughput, utilization,</text>
+<text x="278.00" y="306.00" font-size="10.4" fill="#1F2937" font-weight="400" text-anchor="middle">load imbalance</text>
+<rect x="382.00" y="216.00" width="164.00" height="112.00" fill="#ECFDF5" rx="10" stroke="#059669" stroke-width="1.4"/>
+<circle cx="399.00" cy="216.00" r="9.40" fill="#059669" stroke="#FFFFFF" stroke-width="2.4"/>
+<text x="399.00" y="220.00" font-size="11.0" fill="#FFFFFF" font-weight="700" text-anchor="middle">7</text>
+<text x="464.00" y="245.00" font-size="12.2" fill="#059669" font-weight="700" text-anchor="middle">Aggregation</text>
+<text x="464.00" y="269.00" font-size="10.4" fill="#1F2937" font-weight="400" text-anchor="middle">mean / std / min / max</text>
+<text x="464.00" y="287.50" font-size="10.4" fill="#1F2937" font-weight="400" text-anchor="middle">summary.csv (28 rows)</text>
+<text x="464.00" y="306.00" font-size="10.4" fill="#1F2937" font-weight="400" text-anchor="middle">trials.csv (540 rows)</text>
+<rect x="568.00" y="216.00" width="164.00" height="112.00" fill="#EFF6FF" rx="10" stroke="#2563EB" stroke-width="1.4"/>
+<circle cx="585.00" cy="216.00" r="9.40" fill="#2563EB" stroke="#FFFFFF" stroke-width="2.4"/>
+<text x="585.00" y="220.00" font-size="11.0" fill="#FFFFFF" font-weight="700" text-anchor="middle">8</text>
+<text x="650.00" y="245.00" font-size="12.2" fill="#2563EB" font-weight="700" text-anchor="middle">Artifacts &amp; report</text>
+<text x="650.00" y="269.00" font-size="10.4" fill="#1F2937" font-weight="400" text-anchor="middle">sample schedules, VM loads</text>
+<text x="650.00" y="287.50" font-size="10.4" fill="#1F2937" font-weight="400" text-anchor="middle">console verification</text>
+<text x="650.00" y="306.00" font-size="10.4" fill="#1F2937" font-weight="400" text-anchor="middle">charts and this report</text>
+<line x1="176.00" y1="80.00" x2="186.00" y2="80.00" stroke="#334155" stroke-width="1.7"/>
+<path d="M 193.00 80.00 L 186.00 76.64 L 186.00 83.36 Z" fill="#334155"/>
+<line x1="362.00" y1="80.00" x2="372.00" y2="80.00" stroke="#334155" stroke-width="1.7"/>
+<path d="M 379.00 80.00 L 372.00 76.64 L 372.00 83.36 Z" fill="#334155"/>
+<line x1="548.00" y1="80.00" x2="558.00" y2="80.00" stroke="#334155" stroke-width="1.7"/>
+<path d="M 565.00 80.00 L 558.00 76.64 L 558.00 83.36 Z" fill="#334155"/>
+<line x1="650.00" y1="138.00" x2="650.00" y2="206.00" stroke="#334155" stroke-width="1.7"/>
+<path d="M 650.00 213.00 L 653.36 206.00 L 646.64 206.00 Z" fill="#334155"/>
+<line x1="565.00" y1="272.00" x2="555.00" y2="272.00" stroke="#334155" stroke-width="1.7"/>
+<path d="M 548.00 272.00 L 555.00 275.36 L 555.00 268.64 Z" fill="#334155"/>
+<line x1="379.00" y1="272.00" x2="369.00" y2="272.00" stroke="#334155" stroke-width="1.7"/>
+<path d="M 362.00 272.00 L 369.00 275.36 L 369.00 268.64 Z" fill="#334155"/>
+<line x1="193.00" y1="272.00" x2="183.00" y2="272.00" stroke="#334155" stroke-width="1.7"/>
+<path d="M 176.00 272.00 L 183.00 275.36 L 183.00 268.64 Z" fill="#334155"/>
+<line x1="464.00" y1="138.00" x2="464.00" y2="189.00" stroke="#D97706" stroke-width="1.3" stroke-dasharray="4 3"/>
+<line x1="464.00" y1="189.00" x2="650.00" y2="189.00" stroke="#D97706" stroke-width="1.3" stroke-dasharray="4 3"/>
+<line x1="650.00" y1="189.00" x2="650.00" y2="213.00" stroke="#D97706" stroke-width="1.3" stroke-dasharray="4 3"/>
+<text x="557.00" y="183.00" font-size="9.8" fill="#B45309" font-weight="400" text-anchor="middle" font-style="italic">planned timestamps are compared with observations</text>
+</svg>
